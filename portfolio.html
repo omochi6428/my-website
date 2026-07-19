@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayano's Website - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Ayano's ISSE Space</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="portfolio.html" class="active">Portfolio</a></li>
+            <li><a href="trivia.html">Trivia</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        
+        <aside class="left-sidebar">
+            <h3>Useful Links</h3>
+            <ul>
+                <li><a href="https://www.ritsumei.ac.uk/" target="_blank">Ritsumeikan University</a></li>
+                <li><a href="https://github.com/" target="_blank">GitHub</a></li>
+                <li><a href="https://www.w3schools.com/" target="_blank">W3Schools</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <h2>Portfolio</h2>
+            <p>Here is a summary of my experiences, achievements, and projects.</p>
+            <div class="table-responsive">
+                <table class="portfolio-table">
+                    <thead>
+                        <tr>
+                            <th>No.</th>
+                            <th>Project / Activity</th>
+                            <th>Description</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>App Development Project</td>
+                            <td>Founded a student organization to develop a career support application connecting high school and university students.</td>
+                            <td>Late 2025 - Present</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Entrepreneurship Camp</td>
+                            <td>Participated in an intensive business ideas challenge and won the Excellence Award.</td>
+                            <td>Oct 2025</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Study Abroad in the UK</td>
+                            <td>Conducted tourism research for one month through the "Tobitate! Ryugaku Japan" program.</td>
+                            <td>High School</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Performance Arts Training</td>
+                            <td>Practiced ballet for 10 years and electone for 6 years, developing dedication and creativity.</td>
+                            <td>2015 - 2025</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>"Super Unity Maker" Project</td>
+                            <td>Developed and debugged interactive game elements using Unity and C#.</td>
+                            <td>Nov 2025</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+
+        <aside class="right-sidebar">
+            <h3>Contact</h3>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" required placeholder="Your Name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" required placeholder="Your Email">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" required placeholder="Your Message..."></textarea>
+                </div>
+                <button type="submit">Send</button>
+            </form>
+        </aside>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 My Website | <a href="https://github.com" target="_blank">GitHub</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

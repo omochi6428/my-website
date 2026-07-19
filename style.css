@@ -1,0 +1,240 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #ffffff;
+    color: #000000;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 2rem 3rem;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #000000;
+}
+
+nav {
+    background-color: #e5e5e5;
+    padding: 1.5rem 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+}
+
+nav ul li a {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #000000;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    transition: opacity 0.2s;
+}
+
+nav ul li a:hover {
+    opacity: 0.6;
+}
+
+nav ul li a.active {
+    border-bottom: 2px solid #000000;
+}
+
+.container {
+    display: flex;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    min-height: 500px;
+}
+
+.left-sidebar {
+    flex: 1;
+    padding: 3rem;
+}
+
+.main-content {
+    flex: 2;
+    padding: 3rem;
+    border-left: 1px solid #e5e5e5;
+    border-right: 1px solid #e5e5e5;
+}
+
+.right-sidebar {
+    flex: 1;
+    padding: 3rem;
+}
+
+.left-sidebar h3, .main-content h2, .right-sidebar h3 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+.left-sidebar ul {
+    list-style: none;
+}
+
+.left-sidebar ul li {
+    margin-bottom: 0.8rem;
+}
+
+.left-sidebar ul li a {
+    color: #0000ee;
+    text-decoration: underline;
+    font-size: 1.1rem;
+}
+
+.main-content p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.image-area {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.responsive-img {
+    max-width: 100%;
+    height: auto;
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: bold;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.form-group textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+button {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.table-responsive {
+    overflow-x: auto;
+    margin-top: 1.5rem;
+}
+
+.portfolio-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1.5rem;
+}
+
+.portfolio-table th, .portfolio-table td {
+    padding: 0.8rem;
+    text-align: left;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.portfolio-table th {
+    font-weight: bold;
+    background-color: #f5f5f5;
+}
+
+.quiz-container {
+    background-color: #f9f9f9;
+    padding: 2rem;
+    border-radius: 6px;
+    margin-top: 1.5rem;
+}
+
+.quiz-question {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.quiz-options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-bottom: 1.5rem;
+}
+
+.option-label {
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.option-label input {
+    margin-right: 0.5rem;
+}
+
+.result-box {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    display: none;
+    font-size: 1.1rem;
+}
+
+footer {
+    background-color: #e5e5e5;
+    color: #000000;
+    text-align: center;
+    padding: 2rem 1rem;
+    font-size: 1rem;
+}
+
+footer a {
+    color: #0000ee;
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    .main-content {
+        border-left: none;
+        border-right: none;
+        border-top: 1px solid #e5e5e5;
+        border-bottom: 1px solid #e5e5e5;
+    }
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+}
